@@ -1,0 +1,11 @@
+.hero-grid {
+  background-image:
+    linear-gradient(to right, rgb(255 255 255 / 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgb(255 255 255 / 0.045) 1px, transparent 1px);
+  background-size: 4rem 4rem;
+  mask-image: linear-gradient(to bottom, black 0%, transparent 82%);
+}
+
+.hero-glow {
+  background: radial-gradient(ellipse 55% 42% at 50% 0%, rgb(255 255 255 / 0.08), transparent 75%);
+}
